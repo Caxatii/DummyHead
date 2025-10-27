@@ -424,7 +424,7 @@ MonoBehaviour:
   _inputReader: {fileID: 597268477}
   _fadeDecalSpawner: {fileID: 1130052082}
   _punchData:
-    Force: 100
+    Force: 10
 --- !u!4 &532837410
 Transform:
   m_ObjectHideFlags: 0
@@ -639,58 +639,13 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2800041360628971600, guid: 902219f25edfb994082a1bd1a819c028,
         type: 3}
-      propertyPath: m_XMotion
-      value: 2
+      propertyPath: m_AngularXDrive.positionSpring
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 2800041360628971600, guid: 902219f25edfb994082a1bd1a819c028,
         type: 3}
-      propertyPath: m_YMotion
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 2800041360628971600, guid: 902219f25edfb994082a1bd1a819c028,
-        type: 3}
-      propertyPath: m_ZMotion
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 2800041360628971600, guid: 902219f25edfb994082a1bd1a819c028,
-        type: 3}
-      propertyPath: m_AngularXMotion
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 2800041360628971600, guid: 902219f25edfb994082a1bd1a819c028,
-        type: 3}
-      propertyPath: m_AngularYMotion
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 2800041360628971600, guid: 902219f25edfb994082a1bd1a819c028,
-        type: 3}
-      propertyPath: m_AngularZMotion
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 2800041360628971600, guid: 902219f25edfb994082a1bd1a819c028,
-        type: 3}
-      propertyPath: m_AngularYLimit.limit
-      value: 50
-      objectReference: {fileID: 0}
-    - target: {fileID: 2800041360628971600, guid: 902219f25edfb994082a1bd1a819c028,
-        type: 3}
-      propertyPath: m_XDrive.positionSpring
-      value: 1000
-      objectReference: {fileID: 0}
-    - target: {fileID: 2800041360628971600, guid: 902219f25edfb994082a1bd1a819c028,
-        type: 3}
-      propertyPath: m_LowAngularXLimit.limit
-      value: -50
-      objectReference: {fileID: 0}
-    - target: {fileID: 2800041360628971600, guid: 902219f25edfb994082a1bd1a819c028,
-        type: 3}
-      propertyPath: m_HighAngularXLimit.limit
-      value: 50
-      objectReference: {fileID: 0}
-    - target: {fileID: 2800041360628971600, guid: 902219f25edfb994082a1bd1a819c028,
-        type: 3}
-      propertyPath: m_LinearLimitSpring.spring
-      value: 0
+      propertyPath: m_AngularYZDrive.positionSpring
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 8010113790386516188, guid: 902219f25edfb994082a1bd1a819c028,
         type: 3}
